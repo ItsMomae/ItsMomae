@@ -2,15 +2,15 @@
 
 
 - 🔭 I’m currently working on ...
-  I'm currentrly working on improving my coding skills
+  I'm currently working on improving my coding skills
 - 🌱 I’m currently learning ...
-  Currently trying to improve in python
+  Data science and analysis, trying to get into networking
 - 💬 Ask me about ...
-  Anything basic or intermediate level in Frontend or Python
+  Anything at a basic or intermediate level in Frontend or Python
 - 📫 How to reach me: ...
-  My github and email: m88280350@gmail.com
+  My GitHub and email: m88280350@gmail.com
 - 😄 Pronouns: He/Him
-- ⚡ Fun fact: I'm actually in grade 9
+- ⚡ Fun fact: I'm actually in grade 10
 <!--
 **Motubesgames/Motubesgames** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 Some ideas to get me started
